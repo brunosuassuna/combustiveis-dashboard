@@ -1,0 +1,54 @@
+:root{--page:#f9f9f7;--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;--grid:#e1e0d9;--line:#c9c8c0;--s1:#2a78d6;--s2:#eb6834;--neg:#e34948}
+@media (prefers-color-scheme:dark){:root{--page:#0d0d0d;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;--grid:#2c2c2a;--line:#45453f;--s1:#3987e5;--s2:#d95926;--neg:#e66767}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(135deg,#0c1f3d,#17457e);color:#fff;padding:28px 16px 24px}
+header>div,main,nav>div{max-width:1148px;margin:0 auto}
+h1{font-size:28px;margin:0;letter-spacing:-.02em}
+h2{font-size:15px;margin:0 0 4px}
+header p{margin:4px 0 0;color:#cfdcee;font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--grid)}
+nav>div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 4px}
+main{padding:0 16px 40px}
+button,select,input{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 12px}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:12px 14px;color:var(--ink2);white-space:nowrap}
+nav button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--s1);font-weight:600}
+.barra{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:16px 0}
+.barra button[aria-pressed=true]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.cartao{background:var(--surface);border:1px solid var(--grid);border-radius:14px;padding:16px;margin-bottom:14px;box-shadow:0 4px 16px #0000000a;overflow-x:auto}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:14px}
+.kpis .cartao{margin:0}
+.kpis span{color:var(--ink2);font-size:13px;display:block}
+.kpis b{display:block;font-size:28px;font-weight:600;letter-spacing:-.02em}
+small,.nota{color:var(--muted);font-size:12px}
+.nota{margin:0 0 8px}
+label{display:grid;gap:4px;font-size:12px;color:var(--ink2)}
+.resposta{font-size:20px;margin:8px 0}
+.resposta b{font-size:34px;display:block;letter-spacing:-.02em}
+.legenda{display:flex;gap:16px;font-size:12px;color:var(--ink2);margin-bottom:6px}
+.legenda i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--ink2);font-size:12px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:4px 8px;text-align:right;border-bottom:1px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+details summary{cursor:pointer;color:var(--ink2);margin-top:8px}
+.grupo{display:grid;grid-template-columns:200px 1fr 70px;gap:10px;align-items:center;margin:6px 0}
+.grupo div{height:14px;border-radius:0 4px 4px 0;background:var(--s1)}
+.grupo div.neg{background:var(--neg)}
+.grupo em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.dica{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);padding:6px 9px;border-radius:6px;font-size:12px;white-space:pre-line;z-index:9;display:none}
+.carregando{height:220px;animation:pulsa 1.2s ease-in-out infinite alternate}
+@keyframes pulsa{to{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.carregando{animation:none}}
+@media (max-width:640px){h1{font-size:22px}main{padding:0 8px 32px}.kpis{grid-template-columns:1fr 1fr;gap:8px}.kpis b{font-size:21px}.grupo{grid-template-columns:120px 1fr 60px;font-size:12px}}
+.leitura{margin:6px 0 0;padding-left:18px}.leitura li{margin:4px 0}
+header{background:linear-gradient(135deg,#10261c,#1d5c41)}
+.grupo button{border:0;background:none;padding:0;text-align:left;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.grupo.destaque span,.grupo.destaque button,.grupo.destaque em{font-weight:700}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.duas .cartao{margin:0 0 14px}
+input[type=number]{width:120px}
+ol.fluxo{padding-left:18px}ol.fluxo li{margin:6px 0}

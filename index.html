@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preço dos combustíveis no Brasil</title>
+<meta name="description" content="Onde abastecer é mais caro, se o etanol compensa e quanto custa na sua cidade. Dados da ANP atualizados por um pipeline automático.">
+<meta property="og:title" content="Preço dos combustíveis no Brasil">
+<meta property="og:description" content="Etanol ou gasolina? Compare estados e cidades com dados da ANP.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛽</text></svg>">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header><div>
+  <h1>⛽ Preço dos combustíveis no Brasil</h1>
+  <p>Onde está mais caro, se o etanol compensa e quanto custa na sua cidade.</p>
+  <p id="status" role="status">Carregando os dados…</p>
+</div></header>
+<nav><div id="abas"></div></nav>
+<main>
+  <div class="barra" id="filtros"></div>
+  <div id="pagina"></div>
+  <p class="nota">Fonte: ANP, Levantamento de Preços de Combustíveis (dados abertos). Os valores são medianas dos postos pesquisados, não de todos os postos do país.</p>
+</main>
+<div class="dica" id="dica"></div>
+<script src="js/util.js"></script>
+<script src="js/graficos.js"></script>
+<script src="js/paginas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
